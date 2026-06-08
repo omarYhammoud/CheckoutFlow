@@ -1,0 +1,317 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Inter",sans-serif;
+    background:#f8f8f8;
+}
+
+.checkout-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    min-height:100vh;
+}
+
+/* LEFT PANEL */
+
+.left-panel{
+    background:
+    linear-gradient(
+    rgba(0,0,0,.55),
+    rgba(0,0,0,.55)
+    ),
+    url(/images/wallpaper.webp);
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:40px;
+}
+
+.left-content{
+    width:420px;
+
+    display:flex;
+    flex-direction:column;
+    gap:24px;
+}
+
+.plan-card,
+.summary-card{
+    background:white;
+    padding:32px;
+}
+
+.title-row{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.badge{
+    background:black;
+    color:white;
+    padding:4px 8px;
+    font-size:12px;
+}
+
+.description{
+    margin:20px 0;
+    line-height:1.6;
+}
+
+.price-wrapper{
+    display:flex;
+    align-items:center;
+    gap:16px;
+}
+
+.price{
+    font-family:"Playfair Display",serif;
+    font-size:60px;
+    font-weight:800;
+}
+
+.modify-btn{
+    margin-top:20px;
+    border:none;
+    background:none;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.summary-row{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:15px;
+}
+
+.total{
+    font-family:"Playfair Display",serif;
+    font-size:30px;
+    font-weight:700;
+}
+
+hr{
+    margin:20px 0;
+    border:none;
+    border-top:1px solid #ddd;
+}
+
+/* RIGHT PANEL */
+
+.right-panel{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+.payment-content{
+    width:550px;
+}
+
+.payment-content h1{
+    font-family:"Playfair Display",serif;
+    font-size:64px;
+    margin-bottom:40px;
+}
+
+.section-title{
+    display:block;
+    margin-bottom:15px;
+    font-weight:600;
+}
+
+.billing-options{
+    display:flex;
+    gap:30px;
+    margin-bottom:25px;
+}
+
+.billing-options label{
+    display:flex;
+    gap:8px;
+    align-items:center;
+}
+
+.row{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:16px;
+}
+
+.field{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:18px;
+}
+
+.field label{
+    margin-bottom:8px;
+    font-size:14px;
+}
+
+input,
+select{
+    height:52px;
+    border:1px solid #cfcfcf;
+    padding:0 14px;
+    font-size:15px;
+    outline:none;
+}
+
+input:focus,
+select:focus{
+    border-color:black;
+}
+
+.pay-btn{
+    width:100%;
+    height:58px;
+    background:black;
+    color:white;
+    border:none;
+    margin-top:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.separator{
+    text-align:center;
+    margin:25px 0;
+}
+
+.quick-pay{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
+.quick-pay button{
+    height:52px;
+    background:white;
+    border:1px solid #ccc;
+    cursor:pointer;
+}
+
+/* MOBILE */
+
+@media(max-width:950px){
+
+    .checkout-container{
+        grid-template-columns:1fr;
+    }
+
+    .left-panel{
+        min-height:500px;
+    }
+
+    .left-content,
+    .payment-content{
+        width:100%;
+        max-width:550px;
+    }
+
+    .payment-content h1{
+        font-size:42px;
+    }
+
+    .row{
+        grid-template-columns:1fr;
+    }
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+    display: block;
+    margin-top: 5px;
+    min-height: 16px;
+}
+
+.input-error {
+  border-color: #d93025 !important;
+}
+
+.hidden{
+    display:none;
+}
+
+.modal{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.5);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    z-index:999;
+}
+
+.modal-card{
+    background:white;
+    width:90%;
+    max-width:420px;
+
+    padding:40px;
+    border-radius:16px;
+
+    text-align:center;
+}
+
+.modal-card h2{
+    margin:20px 0 10px;
+}
+
+.modal-card p{
+    color:#666;
+    line-height:1.6;
+    margin-bottom:24px;
+}
+
+.modal-card button{
+    width:100%;
+    height:52px;
+
+    border:none;
+    background:black;
+    color:white;
+
+    cursor:pointer;
+    font-size:16px;
+}
+
+.icon{
+    width:80px;
+    height:80px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:36px;
+    font-weight:bold;
+}
+
+.success-icon{
+    background:#e8f8ed;
+    color:green;
+}
+
+.fail-icon{
+    background:#ffeaea;
+    color:#d93025;
+}

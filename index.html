@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="checkout-container">
+
+        <!-- LEFT SIDE -->
+
+        <section class="left-panel">
+
+            <div class="left-content">
+
+                <div class="plan-card">
+
+                    <div class="title-row">
+                        <h2>Standard</h2>
+                        <span class="badge">20% OFF</span>
+                    </div>
+
+                    <p class="description">
+                        The business phone essentials to get your team up and running.
+                    </p>
+
+                    <div class="price-wrapper">
+
+                        <span class="price" id="price">$15</span>
+
+                        <div>
+                            <p id="billingText">per user / per month</p>
+                            <p>billed annually</p>
+                        </div>
+
+                    </div>
+
+                    <hr>
+
+                    <button class="modify-btn">
+                        Modify plan →
+                    </button>
+
+                </div>
+
+                <div class="summary-card">
+
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span id="subtotal">$180</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Taxes and Fees</span>
+                        <span id="taxes">$18</span>
+                    </div>
+
+                    <hr>
+
+                    <div class="summary-row total">
+                        <span>Total</span>
+                        <span id="total">$198</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- RIGHT SIDE -->
+
+        <section class="right-panel">
+
+            <div class="payment-content">
+
+                <h1>Payment details</h1>
+
+                <form id="paymentForm">
+
+                    <label class="section-title">
+                        Billing period
+                    </label>
+
+                    <div class="billing-options">
+
+                        <label>
+                            <input
+                                type="radio"
+                                checked
+                                name="billing"
+                                value="annual"
+                            >
+                            Annually $15/month
+                        </label>
+
+                        <label>
+                            <input
+                                type="radio"
+                                name="billing"
+                                value="monthly"
+                            >
+                            Monthly $18/month
+                        </label>
+
+                    </div>
+
+                    <div class="row">
+
+                        <div class="field">
+                            <label>Country</label>
+
+                            <select>
+                                <option>United States</option>
+                                <option>Canada</option>
+                                <option>United Kingdom</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label>Zip code</label>
+                            <input
+                            id="zip"
+                            type="text"
+                            placeholder="00000"
+                        >
+                        <small class="error"></small>
+                        </div>
+
+                    </div>
+
+                    <div class="field">
+                        <label>Full Name</label>
+                        <input
+                            id="fullName"
+                            type="text"
+                            placeholder="John Doe"
+                        >
+                        <small class="error"></small>
+                    </div>
+
+                    <div class="field">
+                        <label>Email Address</label>
+
+                        <input
+                            id="email"
+                            type="email"
+                            placeholder="john@example.com"
+                        >
+
+                        <small class="error"></small>
+                    </div>
+
+                    <div class="field">
+                        <label>Phone Number</label>
+                        <input
+                            id="phone"
+                            type="tel"
+                            placeholder="03 012344"
+                        >
+
+                        <small class="error"></small>
+                    </div>
+
+                    <div class="field">
+                        <label>Street Address</label>
+                        <input type="text" placeholder="123 Main Street"
+                        >
+
+                        <small class="error"></small>
+                    </div>
+
+                    <div class="row">
+
+                        <div class="field">
+                            <label>City</label>
+                            <input type="text" placeholder="New York"
+                            >
+
+                            <small class="error"></small>
+                        </div>
+
+                        <div class="field">
+                            <label>State</label>
+                            <input type="text" placeholder="NY">
+
+                            <small class="error"></small>
+                        </div>
+
+                    </div>
+
+                    <div class="field">
+                        <label>Name on card</label>
+                        <input type="text" placeholder="Required">
+
+                        <small class="error"></small>
+                    </div>
+
+                    <div class="field">
+                        <label>Card number</label>
+                        <input
+                            id="cardNumber"
+                            type="text"
+                            maxlength="19"
+                            placeholder="0000 0000 0000 0000"
+                        >
+
+                        <small class="error"></small>
+                    </div>
+
+                    <div class="row">
+
+                        <div class="field">
+                            <label>Expire date</label>
+                            <input
+                                id="expiry"
+                                type="text"
+                                maxlength="5"
+                                placeholder="MM/YY"
+                            >
+                            
+                            <small class="error"></small>
+                        </div>
+
+                        <div class="field">
+                            <label>CVC / CVV</label>
+                            <input
+                                id="cvv"
+                                type="text"
+                                maxlength="4"
+                                placeholder="123"
+                            >
+
+                            <small class="error"></small>
+                        </div>
+
+                    </div>
+
+                    <button
+                        id="submitBtn"
+                        class="pay-btn"
+                        type="submit"
+                    >
+                        Pay and Upgrade
+                    </button>
+
+                    <div class="separator">
+                    
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+<div id="paymentModal" class="modal hidden">
+
+    <div class="modal-card">
+
+        <div id="successState">
+
+            <div class="icon success-icon">✓</div>
+
+            <h2>Payment Successful</h2>
+
+            <p>
+                Your plan has been upgraded successfully.
+            </p>
+
+            <button onclick="closeModal()">
+                Continue
+            </button>
+
+        </div>
+
+        <div id="failureState" class="hidden">
+
+            <div class="icon fail-icon">✕</div>
+
+            <h2>Payment Failed</h2>
+
+            <p>
+                Something went wrong. Please try again.
+            </p>
+
+            <button onclick="closeModal()">
+                Try Again
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
