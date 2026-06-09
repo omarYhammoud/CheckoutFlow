@@ -344,7 +344,6 @@ billingRadios.forEach(radio => {
     });
 });
 
-// can't figure  out how to change on the left side 
 
 price.textContent
 billingText.textContent
